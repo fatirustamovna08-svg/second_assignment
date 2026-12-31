@@ -2,6 +2,7 @@
 public abstract class Vehicle {
     protected String brand;
     protected int year;
+    // Aggregation: the driver exists independently of the vehicle
     private Driver driver;
 
     public Vehicle(String brand, int year) {
@@ -16,7 +17,6 @@ public abstract class Vehicle {
     public void displayInfo() {
         System.out.println("Brand: " + brand + ", year: " + year);
     }
-
     public Driver getDriver() {
         return driver;
     }
@@ -25,7 +25,7 @@ public abstract class Vehicle {
         this.driver = driver;
     }
 
-
+    // Prints driver info, or a message if no driver is assigned
     void displayDriver() {
         if (driver != null) {
             driver.displayDriverInfo();
