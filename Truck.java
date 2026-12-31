@@ -1,3 +1,4 @@
+// A truck with a load capacity and a number of axles
 public class Truck extends Vehicle {
     private double capacity;
     private int numAxles;
