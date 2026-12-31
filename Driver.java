@@ -1,4 +1,4 @@
-// Aggregation: the driver exists independently of the vehicle
+// Represents a driver who can be assigned to several vehicles
 public class Driver {
     private String name;
     private String licenseNumber;
