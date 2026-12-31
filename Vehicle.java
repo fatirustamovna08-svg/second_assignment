@@ -1,4 +1,4 @@
-
+// Abstract base class with the fields and methods shared by all vehicles
 public abstract class Vehicle {
     protected String brand;
     protected int year;
